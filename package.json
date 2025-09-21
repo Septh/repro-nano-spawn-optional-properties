@@ -1,0 +1,11 @@
+{
+  "name": "repro-nano-spawn-optional-properties",
+  "type": "module",
+  "dependencies": {
+    "nano-spawn": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  }
+}

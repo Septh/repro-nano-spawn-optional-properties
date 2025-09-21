@@ -1,7 +1,6 @@
 {
   "include": [ "./index.ts" ],
   "compilerOptions": {
-    "exactOptionalPropertyTypes": true,
     "skipLibCheck": false,
     "skipDefaultLibCheck": true,
 
